@@ -49,7 +49,7 @@ CUDA_VISIBLE_DEVICES=0 python -B run.py \
     * `-th`, `--thread_num`: The number of threads (`num_workers`) for the data loader. Default: 8
     * `-dl`, `--delete_log`: The option whether to delete logs under `[mode]` (i.e., `[LOG_ROOT]/IFAN_CVPR2021/[mode]/*`). The option works only when `--is_train` is specified. Default: `False`
     * `-r`, `--resume`: Resume training with the specified epoch (e.g., `-r 100`). Note that `-dl` should not be specified with this option.
-    * `-ss`, `--save_sample`: Save sample images for both training and testing. Images will be saved in `[LOG_ROOT]/PVDNet_TOG2021/[mode]/sample/`. Default: `False`
+    * `-ss`, `--save_sample`: Save sample images for both training and testing. Images will be saved in `[LOG_ROOT]/RefVSR_CVPR2021/[mode]/sample/`. Default: `False`
     * `-dist`: Enables multi-processing with `DistributedDataParallel`. Default: `False`
     <!--
     </details>
